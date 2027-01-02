@@ -799,6 +799,11 @@
     "source": "Wilson",
     "url": "https://archive.org/details/Wilson5896-v5"
   },
+  "birds/apalis-thoracica.webp": {
+    "pose": "branch",
+    "source": "Swainson",
+    "url": "https://commons.wikimedia.org/wiki/File:Zoological_Illustrations_Volume_III_Series_2_119.jpg"
+  },
   "birds/aphelocephala-leucopsis.webp": {
     "pose": "branch",
     "source": "Gould",
@@ -3099,6 +3104,11 @@
     "source": "von Wright",
     "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00193.jpg"
   },
+  "birds/cuculus-solitarius.webp": {
+    "pose": "branch",
+    "source": "Levaillant",
+    "url": "https://www.e-rara.ch/i3f/v20/11692108/full/full/0/default.jpg"
+  },
   "birds/curruca-communis-2.webp": {
     "pose": "branch",
     "source": "von Wright",
@@ -3423,6 +3433,11 @@
     "pose": "water",
     "source": "Gould",
     "url": "https://digital.lib.ku.edu/ku-gould/13104"
+  },
+  "birds/dendropicos-fuscescens.webp": {
+    "pose": "branch",
+    "source": "Levaillant",
+    "url": "https://www.e-rara.ch/i3f/v20/11692613/full/full/0/default.jpg"
   },
   "birds/dessonornis-caffer.webp": {
     "pose": "branch",
@@ -4933,6 +4948,11 @@
     "pose": "branch",
     "source": "Gould",
     "url": "https://digital.lib.ku.edu/ku-gould/15134"
+  },
+  "birds/hirundo-albigularis.webp": {
+    "pose": "branch",
+    "source": "Strickland",
+    "url": "https://archive.org/details/contributionsor12jard/page/n215/mode/1up"
   },
   "birds/hirundo-neoxena.webp": {
     "pose": "branch",

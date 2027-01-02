@@ -1919,6 +1919,18 @@
    913
   ]
  },
+ "birds/apalis-thoracica.webp": {
+  "box": [
+   0.006,
+   0.008,
+   0.99,
+   0.7
+  ],
+  "cut": [
+   930,
+   1200
+  ]
+ },
  "birds/aphelocephala-leucopsis.webp": {
   "box": [
    0.05771228749916036,
@@ -7439,6 +7451,18 @@
    864
   ]
  },
+ "birds/cuculus-solitarius.webp": {
+  "box": [
+   0.015,
+   0.013,
+   0.987,
+   0.675
+  ],
+  "cut": [
+   794,
+   1200
+  ]
+ },
  "birds/curruca-communis-2.webp": {
   "box": [
    0.01128744627485568,
@@ -8217,6 +8241,18 @@
   "cut": [
    1200,
    723
+  ]
+ },
+ "birds/dendropicos-fuscescens.webp": {
+  "box": [
+   0.02,
+   0.028,
+   0.535,
+   0.64
+  ],
+  "cut": [
+   806,
+   1200
   ]
  },
  "birds/dessonornis-caffer.webp": {
@@ -11840,6 +11876,18 @@
   ],
   "cut": [
    566,
+   1200
+  ]
+ },
+ "birds/hirundo-albigularis.webp": {
+  "box": [
+   0.205,
+   0.111,
+   0.993,
+   0.765
+  ],
+  "cut": [
+   909,
    1200
   ]
  },
