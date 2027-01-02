@@ -179,12 +179,12 @@ Public domain.
 **Werner** - plates drawn by **Jean-Charles Werner** for his *Atlas des oiseaux d'Europe*, lithographed by **Langlumé**. Scans from the **Iconographia Zoologica** collection of the **University of Amsterdam** Special Collections (Artis Library), via the Commons category [Iconographia Zoologica](https://commons.wikimedia.org/wiki/Category:Iconographia_Zoologica), and Natural History Museum Library, London scans via the [Internet Archive](https://archive.org/details/lesoiseauxdeurop01wern). Public domain (Commons: public domain).
 
 **Swainson** - *Zoological Illustrations* by
-**William Swainson** (1829), from the [Wikimedia Commons collection](https://commons.wikimedia.org/wiki/Category:Zoological_Illustrations_Volume_I), and series 2, volume III, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zoological_Illustrations_Volume_III_Series_2_119.jpg);
+**William Swainson** (1829), from the [Wikimedia Commons collection](https://commons.wikimedia.org/wiki/Category:Zoological_Illustrations_Volume_I);
 and his plates for *A Fasciculus of the Birds of China* by **G. R. Gray** (1871), Cornell University Library and Museums Victoria scans via the [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/) and the Internet Archive, and *Fauna Boreali-Americana* with **John Richardson** (1831), Smithsonian Libraries and University of Toronto scans on the [Internet Archive](https://archive.org/details/faunaborealiamer22rich);
 and *A Selection of the Birds of Brazil and Mexico* (1841), from [Wikimedia Commons](https://commons.wikimedia.org/).
 Public domain.
 
-**Strickland** - *Contributions to Ornithology* by **Hugh Edwin Strickland** (1849), from the Internet Archive scan [contributionsor12jard](https://archive.org/details/contributionsor12jard). Public domain.
+**Strickland** - *Contributions to Ornithology* by **Hugh Edwin Strickland** (1849). Academy of Natural Sciences of Drexel University, Library and Archives scan via the [Internet Archive](https://archive.org/details/contributionsor12jard). Public domain.
 
 **Sharpe** - *A Monograph of the Hirundinidae, or Family of Swallows* by
 **Richard Bowdler Sharpe** and **Claude Wilmott Wyatt** (1885-1894), from
