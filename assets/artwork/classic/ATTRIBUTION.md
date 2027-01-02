@@ -184,8 +184,6 @@ and his plates for *A Fasciculus of the Birds of China* by **G. R. Gray** (1871)
 and *A Selection of the Birds of Brazil and Mexico* (1841), from [Wikimedia Commons](https://commons.wikimedia.org/).
 Public domain.
 
-**Strickland** - *Contributions to Ornithology* by **Hugh Edwin Strickland** (1849). Academy of Natural Sciences of Drexel University, Library and Archives scan via the [Internet Archive](https://archive.org/details/contributionsor12jard). Public domain.
-
 **Sharpe** - *A Monograph of the Hirundinidae, or Family of Swallows* by
 **Richard Bowdler Sharpe** and **Claude Wilmott Wyatt** (1885-1894), from
 [Wikimedia Commons](https://commons.wikimedia.org/) and Smithsonian Libraries scans on the [Internet Archive](https://archive.org/details/monographofhirun02sha). Public domain.
